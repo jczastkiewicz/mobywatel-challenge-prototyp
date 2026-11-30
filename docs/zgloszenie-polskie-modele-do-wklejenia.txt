@@ -1,0 +1,1 @@
+Asystent AI jest zaprojektowany na polskim modelu językowym PLLuM (podpis w interfejsie). Asystent ma dostęp tylko do tych danych, które udostępni mu użytkownik (ekran „Co widzi asystent” z wyłącznikami dostępu do danych). W klikalnym prototypie rozmowy są przygotowanymi scenariuszami – model nie jest podłączony.

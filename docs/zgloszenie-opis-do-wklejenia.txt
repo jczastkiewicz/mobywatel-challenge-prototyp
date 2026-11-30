@@ -1,0 +1,18 @@
+PROBLEM, KTÓRY CHCEMY ROZWIĄZAĆ: Obywatel sam pilnuje dziesiątek terminów rozproszonych po różnych rejestrach i urzędach: ważność dowodu i paszportu, OC, badanie techniczne, mandat, odpowiedź na pismo z urzędu skarbowego, szczepienie dziecka. W sytuacji stresowej (zgubiony portfel, kolizja, narodziny dziecka) trudno ustalić, co i w jakiej kolejności zrobić i w którym urzędzie. mObywatel ma coraz więcej usług, ale każdy z nas używa innych. Ten sam układ dla wszystkich oznacza, że trzeba szukać funkcji, których używamy najczęściej. Niektóre dokumenty są potrzebne „od ręki”, np. Karta Dużej Rodziny przy kasie, a dziś trzeba najpierw zalogować się do aplikacji.
+
+KOMU CHCEMY POMÓC: Każdemu, kto korzysta z mObywatela. W prototypie to Marta: mama trojga dzieci z Kartą Dużej Rodziny, kierowca, właścicielka mieszkania (dane fikcyjne).
+
+NASZE ROZWIĄZANIE:
+Proponujemy mObywatela, który nie tylko przechowuje dokumenty, ale również pilnuje spraw urzędowych i przypomina o nich, pokazuje na jednym edytowalnym pulpicie to, co jest ważne dla konkretnej osoby, prowadzi przez typowe sytuacje życiowe i pomaga je załatwić. Asystent AI działający na polskim modelu językowym PLLuM sprawdza, informuje i przygotowuje dokumenty, ale nigdy nie działa sam – każdą czynność urzędową potwierdza człowiek za pomocą Face ID albo PIN-u.
+
+NAJWAŻNIEJSZE PUNKTY:
+1. Alerty terminów urzędowych – aplikacja sama pokazuje terminy i przypomina o nich, zanim upłyną. Widżet „Do zrobienia” i zakładka Sprawy (Do zrobienia, W toku, Pisma, Historia) z jednym licznikiem spraw, które wymagają reakcji. Tylko terminy urzędowe, bez spraw prywatnych, zbędnych informacji i reklam.
+2. Jeden edytowalny pulpit z widżetami – widok, który każdy układa po swojemu: widżety mDowodu, Karty Dużej Rodziny, pojazdu, recept, mandatów. Edycja w jednym miejscu z łatwą nawigacją.
+3. Szybki dostęp do najpotrzebniejszych informacji przed zalogowaniem – edytowalny widok np. z Kartą Dużej Rodziny z minimum danych, numerem 112 i jednym kaflem do wyboru (np. informacje alarmowe ICE).
+4. Ukrywanie danych wrażliwych – prywatność domyślnie: PESEL i numery dokumentów zamaskowane i odsłaniane suwakiem.
+5. Intuicyjna obsługa kodu QR – przycisk „Kod QR” w środku paska pozwala wybrać opcję: Zeskanuj kod, Pokaż mój kod albo Podpisz dokument.
+6. Asystent PLLuM – asystent AI sprawdza, wyjaśnia i przygotowuje dokumenty, ale nic nie robi sam. Każdą czynność urzędową potwierdza człowiek za pomocą Face ID albo PIN-u, a przed operacją nieodwracalną widzi ostrzeżenie. Asystent podaje źródło (gov.pl, MSWiA, CERT Polska).
+
+PRZEPROWADZONE TESTY: 108 ekranów i ok. 2800 interakcji przetestowaliśmy na wiele sposobów: automatyczny audyt połączeń (0 ślepych zaułków), 96 scenariuszy testowych sprawdzanych automatycznie (78 przeklikaliśmy w przeglądarce w pełnym przebiegu, a po każdej kolejnej zmianie – scenariusze, których dotyczyła), przegląd heurystyk Nielsena i WCAG, test z pięcioma osobami, terminy i procedury sprawdzone w ustawach (ISAP) i na gov.pl.
+
+RYZYKA, KTÓRE ZNAMY: Na pulpicie jest dużo danych. Kolejnym krokiem powinna być więc opcja dużego tekstu i widżetów dla seniorów oraz umożliwienie zmiany układu na 1-kolumnowy. Trzeba przeanalizować również potrzeby osób z niepełnosprawnościami. Widżety wymagają stałego dostępu do rejestrów (CEPiK, UFG, IKP, e-Urząd Skarbowy), dlatego każdy widżet ma pokazywać datę aktualizacji i czytelny stan, gdy brakuje danych. Niewrażliwe dane są widoczne przed zalogowaniem – to zmiana w stosunku do obecnych zasad.

@@ -1,0 +1,2952 @@
+{
+ "opis": "Scenariusze regresji jako dane. Krok: klik = tekst widoczny w elemencie albo nazwa warstwy; w = fragment nazwy warstwy-przodka (gdy etykieta się powtarza); oczekiwany = node-id ekranu po kroku, 'BACK' (powrót), 'overlay:<id>' (nakładka), 'ten-sam' (zmiana stanu bez przejścia); Face ID = klik „Face ID – potwierdź” (ikona); „Anuluj” na Face ID = BACK; ekran = jawny ekran kroku (np. nakładka); sprawdz = tekst, który musi być widoczny (tylko test na żywo); brak = tekst, którego nie może być widać (tylko na żywo); przesuniecie = klik o tyle pt pod środkiem napisu (obszar dotyku 44 pt; statycznie: najwyżej leżący klikalny element w tym punkcie). Walidator statyczny: narzedzia/figma/scenariusze-statycznie.js.",
+ "obowiazkowe": [
+  "R2",
+  "R11",
+  "R13",
+  "R18",
+  "R20",
+  "R22",
+  "E1",
+  "E8",
+  "E12",
+  "E13",
+  "E15",
+  "E17",
+  "A4",
+  "E19",
+  "S1",
+  "E21",
+  "E23",
+  "E44",
+  "E45"
+ ],
+ "scenariusze": [
+  {
+   "id": "R1",
+   "nazwa": "Kod KDR przed logowaniem",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Kod QR",
+     "oczekiwany": "76-2905"
+    },
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "17-185"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "nazwa": "Logowanie",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Zaloguj się",
+     "oczekiwany": "6-121"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "nazwa": "Wstecz z usługi",
+   "start": "54-1364",
+   "kroki": [
+    {
+     "klik": "Podatki i opłaty",
+     "oczekiwany": "55-2051"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "nazwa": "Wstecz z historii spraw",
+   "start": "55-1742",
+   "kroki": [
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Sprawdzono Twój PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK",
+     "uwaga": "na żywo: wraca do Spraw z otwartą zakładką Historia"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "nazwa": "Dokumenty",
+   "start": "54-1171",
+   "kroki": [
+    {
+     "klik": "mDowód",
+     "oczekiwany": "54-1785"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "mPrawo jazdy",
+     "oczekiwany": "63-1761"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Moje pojazdy",
+     "oczekiwany": "55-1438"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Paszport",
+     "oczekiwany": "292-4382"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "nazwa": "Awatar",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "nazwa": "Orzełek",
+   "start": "55-1593",
+   "kroki": [
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "nazwa": "Asystent – pisanie",
+   "start": "53-542",
+   "kroki": [
+    {
+     "klik": "Hotspot – pisz",
+     "oczekiwany": "292-4596"
+    },
+    {
+     "klik": "Wyślij",
+     "oczekiwany": "292-4521"
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "nazwa": "Usunięcie widżetu",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Edytuj pulpit",
+     "oczekiwany": "291-4737"
+    },
+    {
+     "klik": "Rozumiem",
+     "oczekiwany": "66-1898"
+    },
+    {
+     "klik": "Usuń – 2×2 – mDowód",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "6-121",
+     "uwaga": "bez czekania – pasek „Cofnij” nie blokuje ekranu"
+    },
+    {
+     "brak": "Marta Kowalska"
+    },
+    {
+     "uwaga": "na żywo: po „Gotowe” KDR sam w rzędzie zajmuje całą szerokość (bez pustej połowy)"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "nazwa": "Przywrócenie widżetu (po R9)",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Edytuj pulpit",
+     "oczekiwany": "291-4737"
+    },
+    {
+     "klik": "Rozumiem",
+     "oczekiwany": "66-1898"
+    },
+    {
+     "klik": "Dodaj widżet",
+     "oczekiwany": "67-2562"
+    },
+    {
+     "klik": "Dodaj",
+     "w": "mDowód",
+     "oczekiwany": "66-1898"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "6-121"
+    },
+    {
+     "sprawdz": "Marta Kowalska"
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "nazwa": "Bilet przed logowaniem",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Ekran przed logowaniem",
+     "oczekiwany": "117-4227"
+    },
+    {
+     "klik": "Usuń",
+     "w": "Kontakt ICE – na ekranie",
+     "oczekiwany": "ten-sam",
+     "uwaga": "obok 112 mieści się jeden kafel – najpierw zwolnij miejsce"
+    },
+    {
+     "klik": "Dodaj",
+     "w": "Bilet",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Wyloguj się",
+     "oczekiwany": "overlay:323-3952"
+    },
+    {
+     "klik": "Wyloguj",
+     "ekran": "323-3952",
+     "oczekiwany": "17-185"
+    },
+    {
+     "sprawdz": "IC 5302 · 7:15"
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "nazwa": "Wyłączenie szybkiego dostępu",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Edytuj ekran przed logowaniem",
+     "oczekiwany": "overlay:537-5126"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "117-3839",
+     "ekran": "537-5126"
+    },
+    {
+     "klik": "Przełącznik",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "17-185"
+    },
+    {
+     "sprawdz": "Szybki dostęp jest wyłączony"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "nazwa": "Płatność mandatu",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "sprawdz": "opłacony 18.10.2026"
+    }
+   ]
+  },
+  {
+   "id": "R14",
+   "nazwa": "Logowanie kodem QR",
+   "start": "43-272",
+   "kroki": [
+    {
+     "klik": "Celownik",
+     "oczekiwany": "103-3802"
+    },
+    {
+     "klik": "Potwierdź logowanie",
+     "oczekiwany": "overlay:575-4937"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "ekran": "575-4937",
+     "oczekiwany": "103-3717"
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "nazwa": "KDR – kod członka rodziny",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Widżet 2×2 – Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "klik": "Kafel – Tomasz Kowalski",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "kod Tomasza otwarty, główny kod zasłonięty"
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "nazwa": "Recepta",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Widżet 2×1 – Recepty",
+     "oczekiwany": "43-440"
+    },
+    {
+     "klik": "Amoksiklav",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "kod recepty Amoksiklav widoczny"
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "nazwa": "Zastrzeżenie PESEL",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zastrzeż",
+     "w": "Pozycja – PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Zastrzeż PESEL teraz",
+     "oczekiwany": "179-3963"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "179-4065"
+    },
+    {
+     "sprawdz": "18.10.2026"
+    },
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    },
+    {
+     "brak": "Zastrzeż numer PESEL"
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "nazwa": "Opłacony mandat znika",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "sprawdz": "✓ Opłacono"
+    },
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    },
+    {
+     "brak": "Mandat 200 zł",
+     "uwaga": "przegląd dnia bez pozycji mandatu"
+    },
+    {
+     "klik": "Sprawy",
+     "w": "Pasek zakładek",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "brak": "Mandat do zapłaty"
+    },
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Mandat opłacony"
+    },
+    {
+     "klik": "Pulpit",
+     "w": "Pasek zakładek",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Widżet 2×1 – Punkty karne",
+     "oczekiwany": "92-3331"
+    },
+    {
+     "sprawdz": "Opłacono"
+    },
+    {
+     "brak": "Zapłać BLIK"
+    },
+    {
+     "uwaga": "zmienne sprawy/mandatDoZaplaty i sprawy/mandatZaplacony"
+    }
+   ]
+  },
+  {
+   "id": "R20",
+   "nazwa": "Zastrzeżony PESEL nie wraca po płatności",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zastrzeż",
+     "w": "Pozycja – PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Zastrzeż PESEL teraz",
+     "oczekiwany": "179-3963"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "179-4065"
+    },
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "brak": "Zastrzeż numer PESEL"
+    },
+    {
+     "sprawdz": "5 pkt karnych"
+    },
+    {
+     "sprawdz": "opłacony 18.10.2026"
+    }
+   ]
+  },
+  {
+   "id": "R21",
+   "nazwa": "Księga wieczysta",
+   "start": "54-1364",
+   "kroki": [
+    {
+     "klik": "Księga wieczysta",
+     "oczekiwany": "346-4382"
+    },
+    {
+     "klik": "Co robić?",
+     "oczekiwany": "331-4276"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "R22",
+   "nazwa": "Stan łączony",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Zaloguj się",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Zastrzeż",
+     "w": "Pozycja – PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Zastrzeż PESEL teraz",
+     "oczekiwany": "179-3963"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "179-4065"
+    },
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Usługi",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1364"
+    },
+    {
+     "klik": "Księga wieczysta",
+     "oczekiwany": "346-4382"
+    },
+    {
+     "klik": "Co robić?",
+     "oczekiwany": "331-4276"
+    },
+    {
+     "klik": "Sprawdź, dokąd się ewakuować",
+     "oczekiwany": "331-4166"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Ekran przed logowaniem",
+     "oczekiwany": "117-4227"
+    },
+    {
+     "klik": "Usuń",
+     "w": "Kontakt ICE – na ekranie",
+     "oczekiwany": "ten-sam",
+     "uwaga": "obok 112 mieści się jeden kafel – najpierw zwolnij miejsce"
+    },
+    {
+     "klik": "Dodaj",
+     "w": "Bilet",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Wyloguj się",
+     "oczekiwany": "overlay:323-3952"
+    },
+    {
+     "klik": "Wyloguj",
+     "ekran": "323-3952",
+     "oczekiwany": "17-185"
+    },
+    {
+     "sprawdz": "IC 5302 · 7:15"
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "nazwa": "Małe linki z obszarem 44 px",
+   "start": "324-4408",
+   "kroki": [
+    {
+     "uwaga": "„przesuniecie”: klikaj tyle pt pod środkiem napisu (poza widocznym tekstem, w obszarze 44 pt)"
+    },
+    {
+     "klik": "Face ID nie rozpoznało",
+     "oczekiwany": "324-4254"
+    },
+    {
+     "klik": "Użyj kodu PIN",
+     "przesuniecie": 8,
+     "oczekiwany": "179-4065"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Wyloguj się",
+     "oczekiwany": "overlay:323-3952"
+    },
+    {
+     "klik": "Wyloguj",
+     "ekran": "323-3952",
+     "przesuniecie": 8,
+     "oczekiwany": "17-185",
+     "uwaga": "przycisk okna 44 pt"
+    },
+    {
+     "klik": "Zobacz szczegóły",
+     "przesuniecie": 8,
+     "oczekiwany": "overlay:537-5174"
+    },
+    {
+     "klik": "Anuluj",
+     "ekran": "537-5174",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Zaloguj się",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Wszystkie sprawy",
+     "przesuniecie": 8,
+     "oczekiwany": "55-1742"
+    }
+   ]
+  },
+  {
+   "id": "N1",
+   "nazwa": "Galeria stanów błędów",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "O aplikacji",
+     "oczekiwany": "324-4408"
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "nazwa": "Brak internetu",
+   "start": "324-4408",
+   "kroki": [
+    {
+     "klik": "Brak internetu",
+     "oczekiwany": "324-3952"
+    },
+    {
+     "klik": "Spróbuj ponownie",
+     "oczekiwany": "6-121"
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "nazwa": "Płatność odrzucona",
+   "start": "324-4408",
+   "kroki": [
+    {
+     "klik": "Płatność odrzucona",
+     "oczekiwany": "324-4093"
+    },
+    {
+     "klik": "Spróbuj ponownie",
+     "oczekiwany": "103-3402"
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "nazwa": "Nieczytelny kod QR",
+   "start": "324-4408",
+   "kroki": [
+    {
+     "klik": "Nieczytelny kod QR",
+     "oczekiwany": "324-4177"
+    },
+    {
+     "klik": "Spróbuj ponownie",
+     "oczekiwany": "43-272"
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "nazwa": "Face ID nieudane",
+   "start": "324-4408",
+   "kroki": [
+    {
+     "klik": "Face ID nie rozpoznało",
+     "oczekiwany": "324-4254"
+    },
+    {
+     "klik": "Użyj kodu PIN",
+     "oczekiwany": "179-4065"
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "nazwa": "Potwierdzenie wylogowania",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Wyloguj się",
+     "oczekiwany": "overlay:323-3952"
+    },
+    {
+     "klik": "Anuluj",
+     "ekran": "323-3952",
+     "oczekiwany": "CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "nazwa": "Pokaż w Do zrobienia",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Pokaż",
+     "w": "Pozycja – Szczepienie Zofii",
+     "oczekiwany": "55-1888"
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "nazwa": "Przegląd dnia",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    },
+    {
+     "klik": "Zapłać",
+     "w": "Mandat",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "nazwa": "Baza wiedzy",
+   "start": "331-4391",
+   "kroki": [
+    {
+     "klik": "Co robić?",
+     "oczekiwany": "331-4276"
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "nazwa": "Schronienie",
+   "start": "331-4276",
+   "kroki": [
+    {
+     "klik": "Sprawdź, dokąd się ewakuować",
+     "oczekiwany": "331-4166"
+    },
+    {
+     "klik": "Inne miejsca",
+     "oczekiwany": "381-5363"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "nazwa": "Szkolenie obronne",
+   "start": "331-4391",
+   "kroki": [
+    {
+     "klik": "Szkolenie obronne",
+     "oczekiwany": "332-4391"
+    },
+    {
+     "klik": "Zapisz się – potwierdź Face ID",
+     "oczekiwany": "358-4418"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "332-4283"
+    },
+    {
+     "klik": "Dodaj do kalendarza",
+     "oczekiwany": "overlay:391-5398"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "ekran": "332-4283",
+     "oczekiwany": "331-4391"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "nazwa": "Status spraw",
+   "start": "331-4391",
+   "kroki": [
+    {
+     "klik": "Moje sprawy",
+     "oczekiwany": "332-4499"
+    },
+    {
+     "klik": "Sprawy",
+     "oczekiwany": "55-1742"
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "nazwa": "Co widzi asystent",
+   "start": "53-542",
+   "kroki": [
+    {
+     "klik": "Model PLLuM",
+     "oczekiwany": "332-4620"
+    }
+   ]
+  },
+  {
+   "id": "E1",
+   "nazwa": "Utrata dowodu",
+   "start": "54-1785",
+   "kroki": [
+    {
+     "klik": "Zgłoś utratę",
+     "oczekiwany": "369-4501"
+    },
+    {
+     "klik": "Anuluj",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Zgłoś utratę",
+     "oczekiwany": "369-4501"
+    },
+    {
+     "klik": "Unieważnij – potwierdź Face ID",
+     "oczekiwany": "369-4771"
+    },
+    {
+     "klik": "Anuluj",
+     "w": "Karta Face ID",
+     "oczekiwany": "BACK",
+     "uwaga": "Anuluj na Face ID wraca do formularza bez zmiany stanu"
+    },
+    {
+     "klik": "Unieważnij – potwierdź Face ID",
+     "oczekiwany": "369-4771"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "369-4640"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "54-1171"
+    }
+   ]
+  },
+  {
+   "id": "E2",
+   "nazwa": "Odpowiedź na pismo",
+   "start": "55-1742",
+   "kroki": [
+    {
+     "klik": "Zakładka – Pisma",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Wyjaśnij pismo",
+     "oczekiwany": "372-5545"
+    },
+    {
+     "klik": "Przygotuję odpowiedź",
+     "oczekiwany": "372-5002"
+    },
+    {
+     "sprawdz": "Po wysłaniu nie wycofasz pisma"
+    },
+    {
+     "klik": "Edytuj treść",
+     "oczekiwany": "overlay:102-3324",
+     "uwaga": "komunikat, nie nowy ekran"
+    },
+    {
+     "klik": "Wyślij – potwierdź Face ID",
+     "oczekiwany": "372-5312",
+     "ekran": "372-5002"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "372-5143"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "55-1742",
+     "uwaga": "na żywo: Sprawy z otwartą zakładką Pisma"
+    }
+   ]
+  },
+  {
+   "id": "E3",
+   "nazwa": "Księga wieczysta – treść i odpis",
+   "start": "346-4382",
+   "kroki": [
+    {
+     "klik": "Dział II",
+     "oczekiwany": "368-4465"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Zamów odpis",
+     "oczekiwany": "372-4742"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E4",
+   "nazwa": "Szybkie sprawy asystenta",
+   "start": "53-542",
+   "kroki": [
+    {
+     "klik": "Miałam stłuczkę",
+     "oczekiwany": "370-4767"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Urodziło nam się dziecko",
+     "oczekiwany": "370-4909"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Dziwny SMS",
+     "oczekiwany": "370-4625"
+    },
+    {
+     "klik": "Zastrzeż PESEL",
+     "oczekiwany": "55-1593"
+    }
+   ]
+  },
+  {
+   "id": "E5",
+   "nazwa": "Sprawy – jeden ekran z zakładkami",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Sprawy",
+     "w": "Pasek zakładek",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "klik": "Odpowiedz na pismo z US",
+     "oczekiwany": "ten-sam",
+     "uwaga": "przełącza na zakładkę Pisma bez kroku w historii"
+    },
+    {
+     "sprawdz": "WYMAGA ODPOWIEDZI"
+    },
+    {
+     "klik": "Zakładka – W toku",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Nie masz spraw w toku"
+    },
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Rozliczenie PIT za 2025"
+    },
+    {
+     "klik": "Zakładka – Do zrobienia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "uwaga": "zakładki bez kroku w historii; Sprawy nie mają „‹” – powrót zakładką Pulpit"
+    }
+   ]
+  },
+  {
+   "id": "E6",
+   "nazwa": "Bilet kolejowy",
+   "start": "369-5087",
+   "kroki": [
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "17-185"
+    }
+   ]
+  },
+  {
+   "id": "E7",
+   "nazwa": "Prawo jazdy w Do zrobienia (po R18)",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Sprawdź",
+     "w": "Pozycja – Prawo jazdy",
+     "oczekiwany": "63-1761"
+    }
+   ]
+  },
+  {
+   "id": "E8",
+   "nazwa": "Unieważniony dowód zostaje zapamiętany",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Zaloguj się",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Dokumenty",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1171"
+    },
+    {
+     "klik": "mDowód",
+     "oczekiwany": "54-1785"
+    },
+    {
+     "klik": "Zgłoś utratę",
+     "oczekiwany": "369-4501"
+    },
+    {
+     "klik": "Unieważnij – potwierdź Face ID",
+     "oczekiwany": "369-4771"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "369-4640"
+    },
+    {
+     "klik": "Wróć do dokumentów",
+     "oczekiwany": "54-1171"
+    },
+    {
+     "sprawdz": "Unieważniony 18.10.2026"
+    },
+    {
+     "klik": "Pulpit",
+     "w": "Pasek zakładek",
+     "oczekiwany": "6-121"
+    },
+    {
+     "sprawdz": "Unieważniony 18.10.2026"
+    }
+   ]
+  },
+  {
+   "id": "E9",
+   "nazwa": "Utrata paszportu",
+   "start": "292-4382",
+   "kroki": [
+    {
+     "klik": "Zgłoś utratę",
+     "oczekiwany": "381-5009"
+    },
+    {
+     "klik": "Unieważnij – potwierdź Face ID",
+     "oczekiwany": "381-5088"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "381-5172"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "54-1171"
+    },
+    {
+     "sprawdz": "unieważniony 18.10.2026"
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "nazwa": "Dodaj dokument",
+   "start": "54-1171",
+   "kroki": [
+    {
+     "klik": "Dodaj dokument",
+     "oczekiwany": "381-5505"
+    }
+   ]
+  },
+  {
+   "id": "E11",
+   "nazwa": "Inne miejsca schronienia",
+   "start": "331-4166",
+   "kroki": [
+    {
+     "klik": "Inne miejsca",
+     "oczekiwany": "381-5363"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E12",
+   "nazwa": "Potwierdź dane i zakres kodu",
+   "start": "54-1785",
+   "kroki": [
+    {
+     "klik": "Potwierdź dane",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "klik": "Pełnoletność",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Osoba pełnoletnia"
+    },
+    {
+     "klik": "Prawo jazdy",
+     "w": "Zakres danych",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Marta Kowalska · kat. B"
+    },
+    {
+     "klik": "Tożsamość",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E13",
+   "nazwa": "Kod zablokowany po unieważnieniu (po E8)",
+   "start": "54-1785",
+   "kroki": [
+    {
+     "uwaga": "wykonuj po E8, przed E31 (po złożeniu wniosku przycisk to „Wniosek złożony”)"
+    },
+    {
+     "klik": "Potwierdź dane",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "sprawdz": "Kod niedostępny"
+    },
+    {
+     "klik": "Pełnoletność",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Kod niedostępny"
+    },
+    {
+     "klik": "Prawo jazdy",
+     "w": "Zakres danych",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "brak": "Kod niedostępny"
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "nazwa": "Przypomnienia",
+   "start": "53-542",
+   "kroki": [
+    {
+     "klik": "Przypomnij mi",
+     "oczekiwany": "overlay:391-5395"
+    }
+   ]
+  },
+  {
+   "id": "E15",
+   "nazwa": "Przełączniki pamiętają stan",
+   "start": "332-4620",
+   "kroki": [
+    {
+     "klik": "Przełącznik (wł.)",
+     "w": "",
+     "oczekiwany": "ten-sam",
+     "uwaga": "na żywo: wyłącz „Dokumenty”"
+    },
+    {
+     "klik": "Pulpit",
+     "w": "Pasek zakładek",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Co widzi asystent",
+     "oczekiwany": "332-4620"
+    },
+    {
+     "uwaga": "na żywo: „Dokumenty” nadal wyłączone"
+    }
+   ]
+  },
+  {
+   "id": "E16",
+   "nazwa": "Usunięcie historii rozmów",
+   "start": "332-4620",
+   "kroki": [
+    {
+     "klik": "Usuń historię rozmów",
+     "oczekiwany": "overlay:398-5521"
+    },
+    {
+     "klik": "Usuń",
+     "ekran": "398-5521",
+     "oczekiwany": "overlay:398-5518"
+    }
+   ]
+  },
+  {
+   "id": "E17",
+   "nazwa": "Latarka i kod ręczny",
+   "start": "43-272",
+   "kroki": [
+    {
+     "klik": "Latarka (wył.)",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Wpisz kod",
+     "oczekiwany": "398-5341"
+    },
+    {
+     "klik": "Wróć do skanowania",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Wpisz kod",
+     "oczekiwany": "398-5341"
+    },
+    {
+     "klik": "Dalej",
+     "oczekiwany": "103-3802"
+    }
+   ]
+  },
+  {
+   "id": "E18",
+   "nazwa": "Tryb edycji bez akcji",
+   "start": "66-1898",
+   "kroki": [
+    {
+     "uwaga": "na żywo: przyciski w „Do zrobienia” są wyszarzone i nie prowadzą do ekranów spraw – dotknięcie otwiera menu widżetu (82-3004)"
+    }
+   ]
+  },
+  {
+   "id": "E19",
+   "nazwa": "Mandat po opłaceniu – spójnie",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "sprawdz": "opłacony 18.10.2026"
+    },
+    {
+     "klik": "Wszystkie sprawy ›",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "klik": "Dokumenty",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1171"
+    },
+    {
+     "klik": "mPrawo jazdy",
+     "oczekiwany": "63-1761"
+    },
+    {
+     "klik": "Historia wykroczeń",
+     "oczekiwany": "92-3331"
+    },
+    {
+     "sprawdz": "Opłacony · 18.10.2026"
+    },
+    {
+     "brak": "Zapłać BLIK"
+    }
+   ]
+  },
+  {
+   "id": "E20",
+   "nazwa": "Forma neutralna przy logowaniu kodem",
+   "start": "398-5341",
+   "kroki": [
+    {
+     "klik": "Dalej",
+     "oczekiwany": "103-3802"
+    },
+    {
+     "sprawdz": "Potwierdzaj tylko kod zeskanowany przed chwilą"
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "nazwa": "Stany ekranu nie dopisują historii",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Widżet 2×2 – Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "klik": "Kafel – Tomasz Kowalski",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Kafel – Antoni Kowalski",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK",
+     "uwaga": "na żywo: jedno „Wstecz” wraca na Pulpit (6-121)"
+    },
+    {
+     "klik": "Dokumenty",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1171"
+    },
+    {
+     "klik": "mDowód",
+     "oczekiwany": "54-1785"
+    },
+    {
+     "klik": "Suwak odsłaniania",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Suwak odsłaniania",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK",
+     "uwaga": "na żywo: wraca do Dokumentów (54-1171)"
+    },
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Zeskanuj kod",
+     "oczekiwany": "43-272"
+    },
+    {
+     "klik": "Pokaż mój kod QR",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "klik": "Pełnoletność",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Prawo jazdy",
+     "w": "Zakres danych",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "BACK",
+     "uwaga": "na żywo: wraca do skanera (43-272)"
+    },
+    {
+     "klik": "Usługi",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1364"
+    },
+    {
+     "uwaga": "Recepty: Pulpit → Recepty → Amoksiklav → Letrox → Wstecz = Pulpit"
+    }
+   ]
+  },
+  {
+   "id": "E21",
+   "nazwa": "Cofnięcie zastrzeżenia PESEL",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zastrzeż",
+     "w": "Pozycja – PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Zastrzeż PESEL teraz",
+     "oczekiwany": "179-3963"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "179-4065"
+    },
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Usługi",
+     "w": "Pasek zakładek",
+     "oczekiwany": "54-1364"
+    },
+    {
+     "uwaga": "na żywo: przez Sprawy › Historia → wiersz „PESEL zastrzeżony” → 55-1593"
+    },
+    {
+     "klik": "Cofnij zastrzeżenie",
+     "ekran": "55-1593",
+     "oczekiwany": "449-4506"
+    },
+    {
+     "klik": "Cofnij – potwierdź Face ID",
+     "oczekiwany": "449-4810"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "449-4642"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "sprawdz": "PESEL niezastrzeżony"
+    },
+    {
+     "sprawdz": "Cofnięcie zastrzeżenia"
+    },
+    {
+     "sprawdz": "Zastrzeżenie w aplikacji"
+    }
+   ]
+  },
+  {
+   "id": "E22",
+   "nazwa": "Paszport – odsłanianie danych",
+   "start": "292-4382",
+   "kroki": [
+    {
+     "klik": "Suwak odsłaniania",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "EP 4471029"
+    },
+    {
+     "klik": "Suwak odsłaniania – wł.",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "EP •••••29"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E23",
+   "nazwa": "Unieważniony dowód – wygląd i akcje (po E8)",
+   "start": "54-1785",
+   "kroki": [
+    {
+     "uwaga": "wykonuj po E8, przed E31 (po złożeniu wniosku przycisk to „Wniosek złożony”)"
+    },
+    {
+     "brak": "Zgłoś utratę"
+    },
+    {
+     "sprawdz": "Nowy dowód"
+    },
+    {
+     "sprawdz": "Dokument unieważniony"
+    },
+    {
+     "klik": "Potwierdź dane",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "sprawdz": "kod niedostępny – dowód unieważniony"
+    }
+   ]
+  },
+  {
+   "id": "E24",
+   "nazwa": "Kod wpisany ręcznie",
+   "start": "43-272",
+   "kroki": [
+    {
+     "klik": "Wpisz kod",
+     "oczekiwany": "398-5341"
+    },
+    {
+     "klik": "Dalej",
+     "oczekiwany": "103-3802"
+    },
+    {
+     "sprawdz": "Kod wpisano ręcznie"
+    }
+   ]
+  },
+  {
+   "id": "E25",
+   "nazwa": "Stan ekranu resetuje się po ponownym wejściu",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Widżet 2×2 – Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "klik": "Kafel – Tomasz Kowalski",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Widżet 2×2 – Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "uwaga": "na żywo: widać główny kod (Marty), nie kod Tomasza"
+    }
+   ]
+  },
+  {
+   "id": "E26",
+   "nazwa": "Potwierdź uprawnienia w mPrawie jazdy",
+   "start": "63-1761",
+   "kroki": [
+    {
+     "klik": "Potwierdź uprawnienia",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "sprawdz": "Marta Kowalska · kat. B"
+    }
+   ]
+  },
+  {
+   "id": "E27",
+   "nazwa": "Historia spraw po zmianach stanu (po R20)",
+   "start": "55-1742",
+   "kroki": [
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "PESEL zastrzeżony"
+    },
+    {
+     "klik": "PESEL zastrzeżony",
+     "w": "Lista – Historia",
+     "oczekiwany": "55-1593",
+     "uwaga": "wiersz widoczny tylko po zastrzeżeniu"
+    },
+    {
+     "uwaga": "wiersz „PESEL zastrzeżony” znika po cofnięciu zastrzeżenia (E21)"
+    }
+   ]
+  },
+  {
+   "id": "E28",
+   "nazwa": "Stan po wysłaniu pisma (po E2)",
+   "start": "55-1742",
+   "kroki": [
+    {
+     "klik": "Zakładka – Pisma",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "wysłano"
+    },
+    {
+     "uwaga": "Pisma: przy wezwaniu „wysłano”, bez przycisków Wyjaśnij/Odpowiedz; W toku: „Wezwanie do złożenia wyjaśnień · wysłano 18.10”"
+    }
+   ]
+  },
+  {
+   "id": "E29",
+   "nazwa": "Wybór opcji (radio) – bez kroku w historii",
+   "start": "369-4501",
+   "kroki": [
+    {
+     "klik": "Dowód skradziony",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Dowód uszkodzony",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Anuluj",
+     "oczekiwany": "BACK",
+     "uwaga": "Wstecz wraca od razu do mDowodu, nie do poprzedniej opcji"
+    }
+   ]
+  },
+  {
+   "id": "E30",
+   "nazwa": "Cofnięcie PESEL bezterminowo – teksty zależne od wyboru",
+   "start": "449-4506",
+   "kroki": [
+    {
+     "klik": "Bezterminowo",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "uwaga": "dalej: Face ID 14d „Cofasz zastrzeżenie bezterminowo”, wynik 14e „PESEL niezastrzeżony bezterminowo”, bez „Wróci samo”"
+    }
+   ]
+  },
+  {
+   "id": "E31",
+   "nazwa": "Wniosek o nowy dowód (po E1)",
+   "start": "369-4640",
+   "kroki": [
+    {
+     "klik": "Złóż wniosek o nowy dowód",
+     "oczekiwany": "475-4627"
+    },
+    {
+     "klik": "Urząd Dzielnicy Śródmieście",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Masz 30 dni na wizytę w urzędzie"
+    },
+    {
+     "klik": "Podpisz i wyślij – potwierdź Face ID",
+     "oczekiwany": "475-4799"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "475-4718"
+    },
+    {
+     "sprawdz": "Urząd Dzielnicy Śródmieście"
+    },
+    {
+     "klik": "Zobacz w Sprawach",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "klik": "Wniosek o dowód osobisty",
+     "oczekiwany": "475-4718"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "369-4640",
+     "uwaga": "Wstecz z wyniku wraca do ekranu sprawy (12w); tam „Wniosek złożony · wizyta do 17.11 ›” zamiast przycisku wniosku"
+    },
+    {
+     "klik": "Wróć do dokumentów",
+     "oczekiwany": "54-1171"
+    }
+   ]
+  },
+  {
+   "id": "E32",
+   "nazwa": "Wizyta po nowy paszport (po E9)",
+   "start": "381-5172",
+   "kroki": [
+    {
+     "klik": "Umów wizytę po nowy paszport",
+     "oczekiwany": "476-4746"
+    },
+    {
+     "klik": "Punkt paszportowy Bielany",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "pt. 23.10, 13:00",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Zarezerwuj termin",
+     "oczekiwany": "476-4860"
+    },
+    {
+     "sprawdz": "pt. 23.10, 13:00"
+    },
+    {
+     "sprawdz": "Punkt paszportowy Bielany"
+    },
+    {
+     "klik": "Dodaj do kalendarza",
+     "oczekiwany": "overlay:391-5398"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "ekran": "476-4860",
+     "oczekiwany": "381-5172"
+    }
+   ]
+  },
+  {
+   "id": "E33",
+   "nazwa": "Ekran przed logowaniem: usuń KDR (ICE domyślnie)",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Edytuj ekran przed logowaniem",
+     "oczekiwany": "overlay:537-5126"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "117-3839",
+     "ekran": "537-5126"
+    },
+    {
+     "klik": "Usuń",
+     "w": "Karta Dużej Rodziny",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "17-185"
+    },
+    {
+     "sprawdz": "Dane alarmowe"
+    },
+    {
+     "brak": "Numer karty"
+    }
+   ]
+  },
+  {
+   "id": "E34",
+   "nazwa": "Po złożonym wniosku nie da się złożyć drugiego (po E31)",
+   "start": "54-1785",
+   "kroki": [
+    {
+     "klik": "Wniosek złożony",
+     "oczekiwany": "475-4718",
+     "uwaga": "na mDowodzie „Wniosek złożony” zamiast „Zgłoś utratę”/„Nowy dowód”; to samo w rozmowie 05c („Wniosek złożony – zobacz”)"
+    }
+   ]
+  },
+  {
+   "id": "E35",
+   "nazwa": "Ekran przed logowaniem – jedno miejsce obok 112",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Ekran przed logowaniem",
+     "oczekiwany": "117-4227"
+    },
+    {
+     "sprawdz": "Obok numeru 112 mieści się jeden kafel"
+    },
+    {
+     "uwaga": "„+” przy biletcie, portfelu i Skanuj QR wyszarzone, bo miejsce zajmuje ICE"
+    },
+    {
+     "klik": "Usuń",
+     "w": "Kontakt ICE – na ekranie",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "brak": "Obok numeru 112 mieści się jeden kafel"
+    },
+    {
+     "klik": "Dodaj",
+     "w": "Skanuj kod QR",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Obok numeru 112 mieści się jeden kafel"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "53-981"
+    }
+   ]
+  },
+  {
+   "id": "E36",
+   "nazwa": "Edycja pulpitu – pasek „Cofnij” nie blokuje ekranu",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Edytuj pulpit",
+     "oczekiwany": "291-4737"
+    },
+    {
+     "klik": "Rozumiem",
+     "oczekiwany": "66-1898"
+    },
+    {
+     "klik": "Usuń – 2×2 – mDowód",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Usunięto widżet mDowód"
+    },
+    {
+     "klik": "Usuń – 2×1 – Recepty",
+     "oczekiwany": "ten-sam",
+     "uwaga": "od razu, bez czekania; pasek pokazuje teraz Recepty"
+    },
+    {
+     "klik": "Cofnij",
+     "w": "Pasek – usunięto Recepty",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "6-121",
+     "uwaga": "na pulpicie Recepty są, mDowodu nie ma"
+    }
+   ]
+  },
+  {
+   "id": "E37",
+   "nazwa": "Kafel Skanuj QR (po zamianie z ICE)",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Edytuj ekran przed logowaniem",
+     "oczekiwany": "overlay:537-5126"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "ekran": "537-5126",
+     "oczekiwany": "117-3839"
+    },
+    {
+     "klik": "Usuń",
+     "w": "Kontakt ICE – na ekranie",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Dodaj",
+     "w": "Skanuj kod QR",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "17-185"
+    },
+    {
+     "klik": "Widżet – Skanuj kod QR",
+     "oczekiwany": "overlay:537-5198"
+    },
+    {
+     "klik": "Anuluj",
+     "ekran": "537-5198",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Widżet – Skanuj kod QR",
+     "oczekiwany": "overlay:537-5198"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "ekran": "537-5198",
+     "oczekiwany": "43-272"
+    }
+   ]
+  },
+  {
+   "id": "E38",
+   "nazwa": "ICE na ekranie logowania – dialog (domyślnie)",
+   "start": "17-185",
+   "kroki": [
+    {
+     "klik": "Widżet – ICE",
+     "oczekiwany": "overlay:535-4856"
+    },
+    {
+     "sprawdz": "KONTAKT ALARMOWY"
+    },
+    {
+     "sprawdz": "DANE MEDYCZNE"
+    },
+    {
+     "klik": "Zamknij",
+     "ekran": "535-4856",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "uwaga": "kafel nie pokazuje imienia; „Zadzwoń” zamyka dialog (atrapa)"
+    }
+   ]
+  },
+  {
+   "id": "E39",
+   "nazwa": "ICE w Profilu – edycja",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Informacje alarmowe (ICE)",
+     "oczekiwany": "537-4927"
+    },
+    {
+     "klik": "Pokaż na ekranie przed logowaniem",
+     "oczekiwany": "117-4227"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Zapisz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E40",
+   "nazwa": "Face ID z „Szczegóły” – PIN",
+   "start": "537-5174",
+   "kroki": [
+    {
+     "klik": "Użyj kodu PIN",
+     "w": "Karta Face ID",
+     "oczekiwany": "292-4201"
+    }
+   ]
+  },
+  {
+   "id": "E41",
+   "nazwa": "Profil – dane kontaktowe (edycja)",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Dane kontaktowe",
+     "oczekiwany": "538-4839"
+    },
+    {
+     "klik": "Zapisz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E42",
+   "nazwa": "Zgubiony portfel w asystencie – ostrzeżenie i Face ID",
+   "start": "179-4473",
+   "kroki": [
+    {
+     "sprawdz": "Unieważnienia dowodu nie da się cofnąć"
+    },
+    {
+     "klik": "Zastrzeż zaznaczone – potwierdź Face ID",
+     "ekran": "179-4473",
+     "oczekiwany": "179-4607"
+    },
+    {
+     "sprawdz": "Unieważniasz dowód osobisty"
+    },
+    {
+     "klik": "Anuluj",
+     "w": "Karta Face ID",
+     "oczekiwany": "BACK"
+    }
+   ]
+  },
+  {
+   "id": "E43",
+   "nazwa": "Sprawy po czynnościach (po E2, E31, R13)",
+   "start": "55-1742",
+   "kroki": [
+    {
+     "klik": "Zakładka – W toku",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Wniosek o dowód osobisty"
+    },
+    {
+     "sprawdz": "Odpowiedź na pismo z US"
+    },
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Mandat opłacony"
+    },
+    {
+     "uwaga": "w Do zrobienia znika mandat i pismo z US; w W toku brak napisu „Nie masz spraw w toku”"
+    },
+    {
+     "uwaga": "po E31 w Do zrobienia znika „Dowód osobisty · unieważniony · złóż wniosek o nowy”; po E32 znika „Paszport · umów wizytę po nowy”"
+    }
+   ]
+  },
+  {
+   "id": "E44",
+   "nazwa": "Nowa nawigacja: Kod QR, punkty karne, Sprawy, Konto",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Widżet 2×1 – Punkty karne",
+     "oczekiwany": "92-3331"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Zeskanuj kod",
+     "oczekiwany": "43-272"
+    },
+    {
+     "sprawdz": "Pokaż mój kod QR"
+    },
+    {
+     "klik": "Podpisz dokument",
+     "oczekiwany": "64-1924"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Sprawy",
+     "w": "Pasek zakładek",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "klik": "Zakładka – Pisma",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "WYMAGA ODPOWIEDZI"
+    },
+    {
+     "klik": "Zakładka – Historia",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Sprawdzono Twój PESEL"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "sprawdz": "APLIKACJA"
+    },
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    }
+   ]
+  },
+  {
+   "id": "E45",
+   "nazwa": "Licznik Spraw i zamykanie skanera",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Zeskanuj kod",
+     "oczekiwany": "43-272"
+    },
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "BACK",
+     "uwaga": "„✕” w prawym górnym rogu skanera wraca na Pulpit"
+    },
+    {
+     "sprawdz": "3",
+     "uwaga": "licznik na zakładce Sprawy = 3 (mandat, pismo z US, PESEL)"
+    },
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "uwaga": "licznik na zakładce Sprawy = 2; po zastrzeżeniu PESEL = 1, po wysłaniu odpowiedzi do US znika"
+    },
+    {
+     "klik": "Sprawy",
+     "w": "Pasek zakładek",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "uwaga": "Sprawy bez „‹”; na segmencie Pisma czerwona kropka, dopóki pismo czeka na odpowiedź"
+    }
+   ]
+  },
+  {
+   "id": "E46",
+   "nazwa": "Usługi – jedna lista wszystkich usług",
+   "start": "54-1364",
+   "kroki": [
+    {
+     "klik": "Zastrzeż numer PESEL",
+     "oczekiwany": "55-1593"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Mandaty i punkty karne",
+     "oczekiwany": "92-3331"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Karta Dużej Rodziny",
+     "oczekiwany": "42-98"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Recepty",
+     "oczekiwany": "43-440"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Księga wieczysta",
+     "oczekiwany": "346-4382"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Wniosek o nowy dowód",
+     "oczekiwany": "475-4627"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Zgubiony portfel",
+     "oczekiwany": "292-4283"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "54-1364",
+     "uwaga": "warunek: wejście z Usług (zmienna usl/zWiersza) → Usługi; z Face ID → Pulpit"
+    },
+    {
+     "klik": "Pisma od urzędów",
+     "oczekiwany": "55-1742"
+    }
+   ]
+  },
+  {
+   "id": "E47",
+   "nazwa": "Usługi – wyszukiwanie (przykład „mandat”)",
+   "start": "54-1364",
+   "kroki": [
+    {
+     "klik": "Szukaj usługi",
+     "oczekiwany": "ten-sam",
+     "uwaga": "zmienne usl/szukaj; pole pokazuje „mandat” i ✕, bez kroku w historii"
+    },
+    {
+     "sprawdz": "WYNIKI DLA „MANDAT” · 1"
+    },
+    {
+     "brak": "ZDROWIE"
+    },
+    {
+     "klik": "Mandaty i punkty karne",
+     "w": "Wyniki wyszukiwania",
+     "oczekiwany": "92-3331"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    },
+    {
+     "sprawdz": "WYNIKI DLA „MANDAT” · 1",
+     "uwaga": "po powrocie wyszukiwanie zostaje"
+    },
+    {
+     "klik": "Wyczyść",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "brak": "WYNIKI DLA"
+    },
+    {
+     "sprawdz": "ZDROWIE"
+    }
+   ]
+  },
+  {
+   "id": "E48",
+   "nazwa": "Powitanie bez imienia (opcja w edytorze)",
+   "start": "17-185",
+   "kroki": [
+    {
+     "sprawdz": "Dzień dobry"
+    },
+    {
+     "brak": "Cześć, Marto"
+    },
+    {
+     "klik": "Zaloguj się",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Awatar (konto)",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Ekran przed logowaniem",
+     "oczekiwany": "117-4227"
+    },
+    {
+     "klik": "Hotspot – 44",
+     "w": "Przełącznik (wył.)",
+     "oczekiwany": "ten-sam",
+     "uwaga": "przełącznik „Pokazuj imię w powitaniu” (zmienne logowanie/imie)"
+    },
+    {
+     "klik": "Gotowe",
+     "oczekiwany": "53-981"
+    },
+    {
+     "klik": "Wyloguj się",
+     "oczekiwany": "overlay:323-3952"
+    },
+    {
+     "klik": "Wyloguj",
+     "ekran": "323-3952",
+     "oczekiwany": "17-185"
+    },
+    {
+     "sprawdz": "Cześć, Marto"
+    },
+    {
+     "brak": "Dzień dobry"
+    }
+   ]
+  },
+  {
+   "id": "E49",
+   "nazwa": "Zgubiony portfel – klikalne pola wyboru",
+   "start": "179-4473",
+   "kroki": [
+    {
+     "klik": "Pole wyboru (zaznaczone)",
+     "w": "Prawo jazdy",
+     "oczekiwany": "ten-sam",
+     "uwaga": "odznacza prawo jazdy (zp/prawo)"
+    },
+    {
+     "klik": "Zastrzeż zaznaczone",
+     "oczekiwany": "179-4607"
+    },
+    {
+     "sprawdz": "Unieważniasz dowód osobisty"
+    },
+    {
+     "sprawdz": "Zastrzegasz numer PESEL"
+    },
+    {
+     "brak": "Zgłaszasz utratę prawa jazdy"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "179-4754"
+    },
+    {
+     "sprawdz": "Dowód osobisty – unieważniony"
+    },
+    {
+     "brak": "Prawo jazdy – utrata zgłoszona"
+    }
+   ]
+  },
+  {
+   "id": "E50",
+   "nazwa": "Okna: Jak działa podpis, Podgląd dokumentu, Udostępnij numer KW",
+   "start": "64-1924",
+   "kroki": [
+    {
+     "klik": "Jak to działa?",
+     "oczekiwany": "overlay:915-5405"
+    },
+    {
+     "sprawdz": "Jak działa podpis kwalifikowany?"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "915-5405",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Podgląd dokumentu",
+     "ekran": "103-3976",
+     "oczekiwany": "overlay:915-5413"
+    },
+    {
+     "sprawdz": "Umowa najmu.pdf · strona 1 z 3"
+    },
+    {
+     "klik": "Zamknij",
+     "ekran": "915-5413",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Udostępnij numer KW",
+     "ekran": "346-4382",
+     "oczekiwany": "overlay:915-5421"
+    },
+    {
+     "klik": "Kopiuj numer",
+     "ekran": "915-5421",
+     "oczekiwany": "overlay:915-5402"
+    }
+   ]
+  },
+  {
+   "id": "E51",
+   "nazwa": "Szkolenie obronne – wybór terminu (radio)",
+   "start": "332-4391",
+   "kroki": [
+    {
+     "klik": "Termin – Przetrwanie",
+     "oczekiwany": "ten-sam",
+     "uwaga": "radio: stan/radio/szkolenie/1, bez kroku w historii"
+    },
+    {
+     "klik": "Zapisz się – potwierdź Face ID",
+     "oczekiwany": "358-4418"
+    },
+    {
+     "sprawdz": "Zapis: Kurs przetrwania, 5.12"
+    },
+    {
+     "klik": "Face ID – potwierdź",
+     "oczekiwany": "332-4283"
+    },
+    {
+     "sprawdz": "sob. 5.12.2026, 9:00–17:00"
+    },
+    {
+     "brak": "sob. 28.11.2026"
+    }
+   ]
+  },
+  {
+   "id": "E52",
+   "nazwa": "Konto – Język i Upoważnienia",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Język",
+     "oczekiwany": "915-5452"
+    },
+    {
+     "klik": "English",
+     "oczekiwany": "overlay:102-3324"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "ekran": "915-5452",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Upoważnienia i pełnomocnictwa",
+     "oczekiwany": "915-5521"
+    },
+    {
+     "sprawdz": "Tomasz Kowalski"
+    },
+    {
+     "klik": "Dodaj upoważnienie",
+     "oczekiwany": "overlay:102-3324"
+    }
+   ]
+  },
+  {
+   "id": "E53",
+   "nazwa": "Asystent – okna „Szczegóły kroku” (powódź, SMS, stłuczka, narodziny)",
+   "start": "331-4276",
+   "kroki": [
+    {
+     "klik": "Pozycja – Przygotuj plecak",
+     "ekran": "331-4276",
+     "oczekiwany": "overlay:933-5480"
+    },
+    {
+     "sprawdz": "Plecak ewakuacyjny"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5480",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Zabezpiecz mieszkanie",
+     "ekran": "331-4276",
+     "oczekiwany": "overlay:933-5487"
+    },
+    {
+     "sprawdz": "Zabezpiecz mieszkanie"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5487",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Nie otwieraj linku",
+     "ekran": "370-4625",
+     "oczekiwany": "overlay:933-5494"
+    },
+    {
+     "sprawdz": "Nie otwieraj linku z SMS-a"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5494",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Przekaż SMS na numer 8080",
+     "ekran": "370-4625",
+     "oczekiwany": "overlay:933-5501"
+    },
+    {
+     "sprawdz": "Przekaż SMS na numer 8080"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5501",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Spiszcie wspólne",
+     "ekran": "370-4767",
+     "oczekiwany": "overlay:933-5508"
+    },
+    {
+     "sprawdz": "Wspólne oświadczenie"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5508",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Sprawdź OC drugiego",
+     "ekran": "370-4767",
+     "oczekiwany": "overlay:933-5515"
+    },
+    {
+     "sprawdz": "Sprawdź OC drugiego auta"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5515",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Zrób zdjęcia",
+     "ekran": "370-4767",
+     "oczekiwany": "overlay:933-5522"
+    },
+    {
+     "sprawdz": "Zdjęcia i zgłoszenie szkody"
+    },
+    {
+     "brak": "telefonicznie, online, w oddziale lub listownie"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5522",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Zgłoś urodzenie",
+     "ekran": "370-4909",
+     "oczekiwany": "overlay:933-5529"
+    },
+    {
+     "sprawdz": "Zgłoś urodzenie w USC"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5529",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – PESEL i zameldowanie",
+     "ekran": "370-4909",
+     "oczekiwany": "overlay:933-5536"
+    },
+    {
+     "sprawdz": "PESEL i zameldowanie dziecka"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5536",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Wniosek o 800+",
+     "ekran": "370-4909",
+     "oczekiwany": "overlay:933-5543"
+    },
+    {
+     "sprawdz": "Wniosek o 800+ w ZUS"
+    },
+    {
+     "klik": "Rozumiem",
+     "ekran": "933-5543",
+     "oczekiwany": "CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "E54",
+   "nazwa": "ICE na ekranie blokady – przełącznik i podgląd",
+   "start": "53-981",
+   "kroki": [
+    {
+     "klik": "Informacje alarmowe (ICE)",
+     "oczekiwany": "537-4927"
+    },
+    {
+     "sprawdz": "Pokaż na ekranie blokady telefonu"
+    },
+    {
+     "klik": "Podgląd ekranu blokady",
+     "oczekiwany": "947-5507"
+    },
+    {
+     "sprawdz": "Tomasz Kowalski"
+    },
+    {
+     "klik": "Zamknij podgląd",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Przełącznik (wł.)",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Podgląd ekranu blokady",
+     "oczekiwany": "947-5507"
+    },
+    {
+     "sprawdz": "ICE nie jest widoczne na ekranie blokady"
+    },
+    {
+     "klik": "Zamknij podgląd",
+     "oczekiwany": "BACK"
+    },
+    {
+     "klik": "Przełącznik (wył.)",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "klik": "Podgląd ekranu blokady",
+     "oczekiwany": "947-5507"
+    },
+    {
+     "klik": "Zadzwoń do Tomasza",
+     "oczekiwany": "overlay:102-3324"
+    }
+   ]
+  },
+  {
+   "id": "E58",
+   "nazwa": "Status spraw u asystenta po opłaceniu mandatu",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    },
+    {
+     "klik": "Moje sprawy",
+     "oczekiwany": "332-4499"
+    },
+    {
+     "sprawdz": "mandat do 19.10"
+    },
+    {
+     "klik": "Logo mObywatel (orzeł)",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Zapłać",
+     "w": "Pozycja – Mandat 200 zł",
+     "oczekiwany": "103-3402"
+    },
+    {
+     "klik": "Zapłać 200,00 zł",
+     "oczekiwany": "103-3307"
+    },
+    {
+     "klik": "Wróć do pulpitu",
+     "oczekiwany": "6-121"
+    },
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    },
+    {
+     "klik": "Moje sprawy",
+     "oczekiwany": "332-4499",
+     "uwaga": "po opłaceniu podpowiedź jest wyżej (przegląd bez pozycji mandatu)"
+    },
+    {
+     "sprawdz": "Mandat opłacony"
+    },
+    {
+     "brak": "mandat do 19.10"
+    },
+    {
+     "klik": "Sprawy",
+     "w": "Podpowiedzi",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "uwaga": "05l: dwie wersje wiadomości asystenta, widoczność ze zmiennych sprawy/mandatDoZaplaty i sprawy/mandatZaplacony"
+    }
+   ]
+  },
+  {
+   "id": "E59",
+   "nazwa": "Pismo z US w Do zrobienia na pulpicie i w przeglądzie dnia",
+   "start": "6-121",
+   "kroki": [
+    {
+     "sprawdz": "kolejność w Do zrobienia: Mandat 200 zł, Odpowiedz na pismo z US, OC Toyoty, Szczepienie Zofii, Zastrzeż numer PESEL"
+    },
+    {
+     "klik": "Pokaż",
+     "w": "Pozycja – Odpowiedz na pismo z US",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "sprawdz": "aktywny segment Pisma, pismo „Wezwanie do złożenia wyjaśnień”"
+    },
+    {
+     "klik": "Zapytaj asystenta",
+     "oczekiwany": "331-4391"
+    },
+    {
+     "klik": "Pokaż",
+     "w": "Odpowiedz na pismo z US",
+     "oczekiwany": "55-1742"
+    },
+    {
+     "uwaga": "Sprawy – Do zrobienia: 3 czerwone kropki (mandat, pismo, PESEL) = licznik 3; OC Toyoty pomarańczowe, bez „pilne”; PESEL za szczepieniem. Po E2 (odpowiedź wysłana) na pulpicie zamiast pisma „Podatek od nieruchomości”, w przeglądzie dnia „Szczepienie Zofii”"
+    }
+   ]
+  },
+  {
+   "id": "E60",
+   "nazwa": "Zgubiłam portfel z przeglądu dnia",
+   "start": "331-4391",
+   "kroki": [
+    {
+     "sprawdz": "podpowiedzi: Zgubiłam portfel, Moje sprawy, Szkolenie obronne – wszystkie w całości, bez przewijania w bok"
+    },
+    {
+     "klik": "Zgubiłam portfel",
+     "oczekiwany": "179-4473"
+    }
+   ]
+  },
+  {
+   "id": "E61",
+   "nazwa": "Kod QR – arkusz wyboru: skanuj, pokaż mój kod, podpisz",
+   "start": "6-121",
+   "kroki": [
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Zamknij",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Pokaż mój kod",
+     "oczekiwany": "64-1814"
+    },
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Podpisz dokument",
+     "oczekiwany": "64-1924"
+    },
+    {
+     "klik": "Kod QR",
+     "w": "Pasek zakładek",
+     "oczekiwany": "overlay:1197-5569"
+    },
+    {
+     "klik": "Opcja – Zeskanuj kod",
+     "oczekiwany": "43-272"
+    }
+   ]
+  },
+  {
+   "id": "E62",
+   "nazwa": "Lista do plecaka – dialog z zaznaczaniem",
+   "start": "331-4276",
+   "kroki": [
+    {
+     "klik": "Lista do plecaka",
+     "ekran": "331-4276",
+     "oczekiwany": "overlay:1207-5706"
+    },
+    {
+     "sprawdz": "Zaznacz, co już masz"
+    },
+    {
+     "klik": "Pozycja – Woda",
+     "ekran": "1207-5706",
+     "oczekiwany": "ten-sam"
+    },
+    {
+     "sprawdz": "Woda, tabletki do uzdatniania wody"
+    },
+    {
+     "uwaga": "pole przy wodzie zaznaczone (niebieskie z ptaszkiem); ponowny klik odznacza; lista przewija się w oknie (widać 5–6 pozycji); dotknięcie karty poza wierszami nie zamyka okna"
+    },
+    {
+     "klik": "Gotowe",
+     "ekran": "1207-5706",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Pozycja – Przygotuj plecak",
+     "ekran": "331-4276",
+     "oczekiwany": "overlay:933-5480"
+    },
+    {
+     "klik": "Otwórz listę do plecaka",
+     "ekran": "933-5480",
+     "oczekiwany": "overlay:1207-5706"
+    },
+    {
+     "uwaga": "lista zastępuje okno „Plecak ewakuacyjny”; woda nadal zaznaczona"
+    },
+    {
+     "klik": "Gotowe",
+     "ekran": "1207-5706",
+     "oczekiwany": "CLOSE"
+    },
+    {
+     "klik": "Lista do plecaka",
+     "ekran": "331-4276",
+     "oczekiwany": "overlay:1207-5706"
+    },
+    {
+     "klik": "Tło – zamknij (góra)",
+     "ekran": "1207-5706",
+     "oczekiwany": "CLOSE"
+    }
+   ]
+  },
+  {
+   "id": "E63",
+   "nazwa": "Schronienie – mapa na podkładzie OpenStreetMap",
+   "start": "331-4276",
+   "kroki": [
+    {
+     "klik": "Sprawdź, dokąd się ewakuować",
+     "oczekiwany": "331-4166"
+    },
+    {
+     "sprawdz": "© OpenStreetMap contributors"
+    },
+    {
+     "sprawdz": "Schronienie · 450 m"
+    },
+    {
+     "sprawdz": "Twój adres"
+    },
+    {
+     "klik": "Inne miejsca",
+     "oczekiwany": "381-5363"
+    },
+    {
+     "klik": "Hotspot – Wstecz",
+     "oczekiwany": "BACK"
+    }
+   ]
+  }
+ ]
+}
